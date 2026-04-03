@@ -4,6 +4,6 @@
   },
   "scripts": {
     "teste": "clear\nvendor/bin/phpunit CalculadoraTeste.php",
-    "dev": "clear\nphp calculadora.php"
+    "dev": "clear\nphp main.php"
   }
 }
