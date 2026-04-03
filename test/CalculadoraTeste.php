@@ -4,6 +4,14 @@ use PHPUnit\Framework\TestCase;
 
 require_once './src/calculadora.php';
 
+function addStream(string $valor) {
+  $stream = fopen('php://memory', 'r+');
+  fwrite($stream, $valor."\n");
+  rewind($stream);
+
+  return $stream;
+}
+
 class CalculadoraTeste extends TestCase {
 
   public function testeSoma() {
@@ -19,15 +27,13 @@ class CalculadoraTeste extends TestCase {
   }
 
   public function testeLerNumero() {
-    $stream = fopen('php://memory', 'r+');
-    fwrite($stream, "10\n");
-    rewind($stream);
-
-    $this->assertEquals(10, lerNumero($stream));
+    $this->assertEquals(10, lerNumero(addStream("10")));
   }
 
   public function testeErroLerNumero() {
     $this->expectException(InvalidArgumentException::class);
+    lerNumero(addStream("não é um número"));
+  }
 
     $stream = fopen('php://memory', 'r+');
     fwrite($stream, "Não é um númeor\n");
