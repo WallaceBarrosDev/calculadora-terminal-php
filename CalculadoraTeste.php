@@ -25,6 +25,16 @@ class CalculadoraTeste extends TestCase {
 
     $this->assertEquals(10, lerNumero($stream));
   }
+
+  public function testeErroLerNumero() {
+    $this->expectException(InvalidArgumentException::class);
+
+    $stream = fopen('php://memory', 'r+');
+    fwrite($stream, "Não é um númeor\n");
+    rewind($stream);
+
+    lerNumero($stream);
+  }
 }
 
 ?>
