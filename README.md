@@ -2,7 +2,8 @@
 
 ## Observação e status do projeto
 
-Projeto ainda em progreço, não esta funcional ainda
+Projeto ainda em progreço
+Atualmente ele pode soma, subtrair e multiplica, apenas número interios e apenas dois por vez
 
 ## como instalar
 
