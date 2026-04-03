@@ -39,7 +39,9 @@ class CalculadoraTeste extends TestCase {
     $this->assertEquals("+", lerOperador(addStream("+")));
   }
 
-    lerNumero($stream);
+  public function testeErroLerOperador() {
+    $this->expectException(InvalidArgumentException::class);
+    lerOperador(addStream("não é um operador"));
   }
 }
 
