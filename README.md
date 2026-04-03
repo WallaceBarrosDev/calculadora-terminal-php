@@ -22,7 +22,7 @@ php main.php
 ou se você gosta do composer, você pode rodar no modo dev
 
 ```besh
-php main.php
+composer dev
 ```
 
 ## como testar
