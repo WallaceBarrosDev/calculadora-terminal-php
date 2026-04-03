@@ -51,4 +51,24 @@ function lerNumero($stream): int {
   return (int) $resultado;
 }
 
+/**
+ * Lê uma entrada do stream e valida se é um operador definido.
+ *
+ * @param resource $stream O resource de entrada (ex: STDIN ou arquivo).
+ * @throws InvalidArgumentException Caso a entada não seja um operador definido.
+ * @return string O operador lido na stream.
+ */
+function lerOperador($stream): string {
+  $operadores = ["+", "-", "*"];
+
+  printf("Digite uma operação: < +, -, * >\n: ");
+  $resultado = trim(fgets($stream));
+
+  if(!in_array($resultado, $operadores)) {
+    throw new InvalidArgumentException("Operador invalido");
+  };
+
+  return $resultado;
+}
+
 ?>
