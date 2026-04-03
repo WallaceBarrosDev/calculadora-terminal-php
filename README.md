@@ -10,19 +10,19 @@ O progrma roda 100% no terminal, você precisa apenas do php 8.5.0 instalado;
 baixe o programa em sua maquina com o git usando o comando
 
 ```besh
-    git clone https://github.com/WallaceBarrosDev/calculadora-terminal-php.git
+git clone https://github.com/WallaceBarrosDev/calculadora-terminal-php.git
 ```
 
 depois basta rodar o php no arquivo main
 
 ```besh
-    php main.php
+php main.php
 ```
 
 ou se você gosta do composer, você pode rodar no modo dev
 
 ```besh
-    php main.php
+php main.php
 ```
 
 ## como testar
@@ -31,13 +31,13 @@ O projeto tem cobertura com teste, você poder rodar os teste com o composer.
 Primeiro instale as dependencias de desenvolvimento do projeto com:
 
 ```besh
-    composer install
+composer install
 ```
 
 Logo apos pode rodar os testes com:
 
 ```besh
-    composer teste
+composer teste
 ```
 
 ## Objetivo do projeto
