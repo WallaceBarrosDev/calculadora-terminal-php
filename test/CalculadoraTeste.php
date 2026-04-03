@@ -35,9 +35,9 @@ class CalculadoraTeste extends TestCase {
     lerNumero(addStream("não é um número"));
   }
 
-    $stream = fopen('php://memory', 'r+');
-    fwrite($stream, "Não é um númeor\n");
-    rewind($stream);
+  public function testelerOperador() {
+    $this->assertEquals("+", lerOperador(addStream("+")));
+  }
 
     lerNumero($stream);
   }
