@@ -1,0 +1,9 @@
+{
+  "require-dev": {
+    "phpunit/phpunit": "^13.0"
+  },
+  "scripts": {
+    "teste": "clear\nvendor/bin/phpunit CalculadoraTeste.php",
+    "dev": "clear\nphp calculadora.php"
+  }
+}
