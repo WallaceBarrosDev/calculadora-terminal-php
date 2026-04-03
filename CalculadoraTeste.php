@@ -1,0 +1,22 @@
+<?php
+
+use PHPUnit\Framework\TestCase;
+
+require_once 'calculadora.php';
+
+class CalculadoraTeste extends TestCase {
+
+  public function testeSoma() {
+    $this->assertEquals(9, soma(5, 4));
+  }
+
+  public function testeSubtração() {
+    $this->assertEquals(3, subtracao(7, 4));
+  }
+
+  public function testeMultiplicacao() {
+    $this->assertEquals(18, multiplicacao(9, 2));
+  }
+}
+
+?>
