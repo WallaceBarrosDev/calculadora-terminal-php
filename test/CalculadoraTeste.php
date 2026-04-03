@@ -2,7 +2,7 @@
 
 use PHPUnit\Framework\TestCase;
 
-require_once 'calculadora.php';
+require_once './src/calculadora.php';
 
 class CalculadoraTeste extends TestCase {
 

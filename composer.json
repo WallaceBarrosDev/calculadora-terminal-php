@@ -3,7 +3,7 @@
     "phpunit/phpunit": "^13.0"
   },
   "scripts": {
-    "teste": "clear\nvendor/bin/phpunit CalculadoraTeste.php",
-    "dev": "clear\nphp main.php"
+    "teste": "clear\nvendor/bin/phpunit test/CalculadoraTeste.php",
+    "dev": "clear\nphp src/main.php"
   }
 }
