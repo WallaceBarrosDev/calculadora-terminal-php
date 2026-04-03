@@ -17,6 +17,14 @@ class CalculadoraTeste extends TestCase {
   public function testeMultiplicacao() {
     $this->assertEquals(18, multiplicacao(9, 2));
   }
+
+  public function testeLerNumero() {
+    $stream = fopen('php://memory', 'r+');
+    fwrite($stream, "10\n");
+    rewind($stream);
+
+    $this->assertEquals(10, lerNumero($stream));
+  }
 }
 
 ?>
